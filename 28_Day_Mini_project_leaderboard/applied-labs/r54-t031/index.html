@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>R54-T031 · Local chart dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 34rem; margin: 2rem auto; padding: 0 1rem; }
+    .controls button { margin-right: .5rem; padding: .35rem .8rem; }
+    .controls button[aria-pressed="true"] { background: #1f6feb; color: #fff; }
+    .chart { list-style: none; padding: 0; margin: 1rem 0; }
+    .chart li { display: grid; grid-template-columns: 6rem 1fr 3rem; gap: .5rem; align-items: center; margin: .35rem 0; }
+    .bar { height: 1rem; background: #1f6feb; border-radius: 3px; transition: width .2s; }
+    .value { text-align: right; font-variant-numeric: tabular-nums; }
+    .no-data { padding: 1rem; background: #fff4e5; border: 1px solid #f0b86e; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <main id="app"></main>
+  <script type="module" src="./example.js"></script>
+</body>
+</html>

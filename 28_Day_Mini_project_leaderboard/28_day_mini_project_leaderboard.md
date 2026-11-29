@@ -35,3 +35,14 @@
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 27](../27_Day_Mini_project_portfolio/27_day_mini_project_portfolio.md) | [Day 29>>](../29_Day_Mini_project_animating_characters/29_day_mini_project_animating_characters.md)
+
+### Added activity: local chart dashboard (applied lab R54-T031)
+
+> This is an added activity, not one of the original numbered exercises.
+
+Build a small dashboard that switches between two local data series without duplicating DOM nodes.
+See [`applied-labs/r54-t031`](./applied-labs/r54-t031/README.md).
+
+- **Inputs:** Series A (`Asha 42, Ben 30, Chen 18`), Series B (`Dara 55, Eli 25, Fay 10`) and an empty series.
+- **Expected result:** A → B → A restores the original A values, the chart keeps exactly one row per data item (existing rows are reused), and the empty series shows `No data to display`.
+- **Check:** `node 28_Day_Mini_project_leaderboard/applied-labs/r54-t031/check.mjs`

@@ -1,0 +1,18 @@
+  ok  initial render shows series A and no no-data message
+  ok  switching to B shows B values
+  ok  A -> B -> A restores the original values
+  ok  switching never duplicates DOM nodes (count stays 3, same <li> elements reused)
+  ok  bar widths scale to the max value of the active series
+  FAIL empty data shows an explicit no-data message and no rows
+       Expected values to be strictly equal:
++ actual - expected
+
++ 'Nothing here'
+- 'No data to display'
+     ^
+
+  ok  recovering from empty back to A restores values and hides the message
+  ok  no console errors or page errors occurred
+
+7/8 tests passed
+T031 mutated exit=1
