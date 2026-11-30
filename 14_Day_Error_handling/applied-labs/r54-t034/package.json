@@ -1,0 +1,6 @@
+{
+  "name": "r54-t034-lab",
+  "private": true,
+  "type": "module",
+  "description": "Applied lab R54-T034. No dependencies: uses only node:test and node:assert/strict."
+}

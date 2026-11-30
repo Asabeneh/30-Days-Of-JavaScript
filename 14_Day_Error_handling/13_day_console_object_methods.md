@@ -162,3 +162,13 @@ Practice
 Practice
 🎉 CONGRATULATIONS ! 🎉
 [<< Day 13](../13_Day_Console_object_methods/13_day_console_object_methods.md) | [Day 15>>](../15_Day_Classes/15_day_classes.md)
+
+### Added activity: exception boundary (applied lab R54-T034)
+
+> This is an added activity, not one of the original numbered exercises.
+
+Parse JSON so that a syntax error becomes a normal result while unrelated programmer errors still surface. See [`applied-labs/r54-t034`](./applied-labs/r54-t034/README.md).
+
+- **Inputs:** `{"count":2}`, the malformed `{"count":`, and a non-text value such as a `Symbol`.
+- **Expected result:** the valid input gives `{ ok: true, value: { count: 2 } }`; the malformed input gives `{ ok: false, error: SyntaxError }`; the `Symbol` makes a `TypeError` escape because the `catch` only handles `SyntaxError`.
+- **Check:** `node --test 14_Day_Error_handling/applied-labs/r54-t034/example.test.mjs`

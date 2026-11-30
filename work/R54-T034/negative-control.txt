@@ -1,0 +1,73 @@
+TAP version 13
+# Subtest: valid {"count":2} succeeds
+ok 1 - valid {"count":2} succeeds
+  ---
+  duration_ms: 1.437157
+  type: 'test'
+  ...
+# Subtest: malformed JSON returns a SyntaxError result instead of throwing
+ok 2 - malformed JSON returns a SyntaxError result instead of throwing
+  ---
+  duration_ms: 0.334151
+  type: 'test'
+  ...
+# Subtest: unrelated programmer errors surface (the catch is not a blanket catch)
+not ok 3 - unrelated programmer errors surface (the catch is not a blanket catch)
+  ---
+  duration_ms: 0.791757
+  type: 'test'
+  location: '/home/claude/work/R54-T034-repo/14_Day_Error_handling/applied-labs/r54-t034/example.test.mjs:21:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception (check).'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  stack: |-
+    TestContext.<anonymous> (file:///home/claude/work/R54-T034-repo/14_Day_Error_handling/applied-labs/r54-t034/example.test.mjs:29:12)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: sequence invariant: valid, malformed, programmer error, valid, malformed
+not ok 4 - sequence invariant: valid, malformed, programmer error, valid, malformed
+  ---
+  duration_ms: 1.803514
+  type: 'test'
+  location: '/home/claude/work/R54-T034-repo/14_Day_Error_handling/applied-labs/r54-t034/example.test.mjs:33:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception (TypeError).'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  stack: |-
+    TestContext.<anonymous> (file:///home/claude/work/R54-T034-repo/14_Day_Error_handling/applied-labs/r54-t034/example.test.mjs:44:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: invariant I1 holds over a longer mixed sequence
+ok 5 - invariant I1 holds over a longer mixed sequence
+  ---
+  duration_ms: 0.427653
+  type: 'test'
+  ...
+# Subtest: state() returns a copy, so callers cannot corrupt lastGood
+ok 6 - state() returns a copy, so callers cannot corrupt lastGood
+  ---
+  duration_ms: 0.228131
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 4
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 92.742597
+exit code with deliberately broken code: 1

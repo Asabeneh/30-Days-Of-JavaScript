@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: valid {"count":2} succeeds
+ok 1 - valid {"count":2} succeeds
+  ---
+  duration_ms: 1.442285
+  type: 'test'
+  ...
+# Subtest: malformed JSON returns a SyntaxError result instead of throwing
+ok 2 - malformed JSON returns a SyntaxError result instead of throwing
+  ---
+  duration_ms: 0.362029
+  type: 'test'
+  ...
+# Subtest: unrelated programmer errors surface (the catch is not a blanket catch)
+ok 3 - unrelated programmer errors surface (the catch is not a blanket catch)
+  ---
+  duration_ms: 0.59614
+  type: 'test'
+  ...
+# Subtest: sequence invariant: valid, malformed, programmer error, valid, malformed
+ok 4 - sequence invariant: valid, malformed, programmer error, valid, malformed
+  ---
+  duration_ms: 1.768795
+  type: 'test'
+  ...
+# Subtest: invariant I1 holds over a longer mixed sequence
+ok 5 - invariant I1 holds over a longer mixed sequence
+  ---
+  duration_ms: 0.295479
+  type: 'test'
+  ...
+# Subtest: state() returns a copy, so callers cannot corrupt lastGood
+ok 6 - state() returns a copy, so callers cannot corrupt lastGood
+  ---
+  duration_ms: 0.138017
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 90.102774
