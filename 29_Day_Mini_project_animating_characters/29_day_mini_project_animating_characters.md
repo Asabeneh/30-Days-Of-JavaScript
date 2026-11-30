@@ -42,3 +42,13 @@
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 28](../28_Day_Mini_project_leaderboard/28_day_mini_project_leaderboard.md) | [Day 30>>](../30_Day_Mini_project_final/30_day_mini_project_final.md)
+
+### Added activity: search and sort composition (applied lab R54-T033)
+
+> This is an added activity, not one of the original numbered exercises.
+
+Combine a case-insensitive search with a numeric sort on a small local dataset, then compare your result with a simple reference. See [`applied-labs/r54-t033`](./applied-labs/r54-t033/README.md).
+
+- **Inputs:** characters Anna 10, Andy 2, Bob 7, Hannah 100, Dan 25, Cara 3; query `an` (also `AN`), sorted low to high.
+- **Expected result:** `Andy 2, Anna 10, Dan 25, Hannah 100`. The same records are selected whatever the letter case, and numeric 2 comes before 10.
+- **Check:** `node 29_Day_Mini_project_animating_characters/applied-labs/r54-t033/check.mjs`

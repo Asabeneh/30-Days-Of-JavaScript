@@ -1,0 +1,140 @@
+  FAIL UI matches the expected-result table for every row
+       query="" direction=asc
++ actual - expected
+
+  [
++   'Anna:10',
+    'Andy:2',
+-   'Cara:3',
+    'Bob:7',
++   'Hannah:100',
+-   'Anna:10',
+    'Dan:25',
++   'Cara:3'
+-   'Hannah:100'
+  ]
+
+  FAIL numeric order: 2 comes before 10 (not string order)
+       Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
++   10,
+    2,
++   100,
+-   10,
+    25,
+-   100
+  ]
+
+  ok  query is case-insensitive: an / AN / aN select the same records
+  ok  no match shows an explicit message; clearing the query restores everything
+  FAIL implementation agrees with the independent reference on every query/direction pair
+       Expected values to be strictly deep-equal:
++ actual - expected
+
++ [
++   {
++     a: '[{"id":1,"name":"Anna","score":10},{"id":2,"name":"Andy","score":2},{"id":3,"name":"Bob","score":7},{"id":4,"name":"Hannah","score":100},{"id":5,"name":"Dan","score":25},{"id":6,"name":"Cara","score":3}]',
++     b: '[{"id":2,"name":"Andy","score":2},{"id":6,"name":"Cara","score":3},{"id":3,"name":"Bob","score":7},{"id":1,"name":"Anna","score":10},{"id":5,"name":"Dan","score":25},{"id":4,"name":"Hannah","score":100}]',
++     d: 'asc',
++     q: ''
++   },
++   {
++     a: '[{"id":1,"name":"Anna","score":10},{"id":2,"name":"Andy","score":2},{"id":3,"name":"Bob","score":7},{"id":4,"name":"Hannah","score":100},{"id":5,"name":"Dan","score":25},{"id":6,"name":"Cara","score":3}]',
++     b: '[{"id":4,"name":"Hannah","score":100},{"id":5,"name":"Dan","score":25},{"id":1,"name":"Anna","score":10},{"id":3,"name":"Bob","score":7},{"id":6,"name":"Cara","score":3},{"id":2,"name":"Andy","score":2}]',
++     d: 'desc',
++     q: ''
++   },
++   {
++     a: '[{"id":1,"name":"Anna","score":10},{"id":2,"name":"Andy","score":2},{"id":3,"name":"Bob","score":7},{"id":4,"name":"Hannah","score":100},{"id":5,"name":"Dan","score":25},{"id":6,"name":"Cara","score":3}]',
++     b: '[{"id":2,"name":"Andy","score":2},{"id":6,"name":"Cara","score":3},{"id":3,"name":"Bob","score":7},{"id":1,"name":"Anna","score":10},{"id":5,"name":"Dan","score":25},{"id":4,"name":"Hannah","score":100}]',
++     d: 'asc',
++     q: ' '
++   },
++   {
++     a: '[{"id":1,"name":"Anna","score":10},{"id":2,"name":"Andy","score":2},{"id":3,"name":"Bob","score":7},{"id":4,"name":"Hannah","score":100},{"id":5,"name":"Dan","score":25},{"id":6,"name":"Cara","score":3}]',
++     b: '[{"id":4,"name":"Hannah","score":100},{"id":5,"name":"Dan","score":25},{"id":1,"name":"Anna","score":10},{"id":3,"name":"Bob","score":7},{"id":6,"name":"Cara","score":3},{"id":2,"name":"Andy","score":2}]',
++     d: 'desc',
++     q: ' '
++   },
++   {
++     a: '[{"id":1,"name":"Anna","score":10},{"id":2,"name":"Andy","score":2},{"id":4,"name":"Hannah","score":100},{"id":5,"name":"Dan","score":25},{"id":6,"name":"Cara","score":3}]',
++     b: '[{"id":2,"name":"Andy","score":2},{"id":6,"name":"Cara","score":3},{"id":1,"name":"Anna","score":10},{"id":5,"name":"Dan","score":25},{"id":4,"name":"Hannah","score":100}]',
++     d: 'asc',
++     q: 'a'
++   },
++   {
++     a: '[{"id":1,"name":"Anna","score":10},{"id":2,"name":"Andy","score":2},{"id":4,"name":"Hannah","score":100},{"id":5,"name":"Dan","score":25},{"id":6,"name":"Cara","score":3}]',
++     b: '[{"id":4,"name":"Hannah","score":100},{"id":5,"name":"Dan","score":25},{"id":1,"name":"Anna","score":10},{"id":6,"name":"Cara","score":3},{"id":2,"name":"Andy","score":2}]',
++     d: 'desc',
++     q: 'a'
++   },
++   {
++     a: '[{"id":1,"name":"Anna","score":10},{"id":2,"name":"Andy","score":2},{"id":4,"name":"Hannah","score":100},{"id":5,"name":"Dan","score":25},{"id":6,"name":"Cara","score":3}]',
++     b: '[{"id":2,"name":"Andy","score":2},{"id":6,"name":"Cara","score":3},{"id":1,"name":"Anna","score":10},{"id":5,"name":"Dan","score":25},{"id":4,"name":"Hannah","score":100}]',
++     d: 'asc',
++     q: 'A'
++   },
++   {
++     a: '[{"id":1,"name":"Anna","score":10},{"id":2,"name":"Andy","score":2},{"id":4,"name":"Hannah","score":100},{"id":5,"name":"Dan","score":25},{"id":6,"name":"Cara","score":3}]',
++     b: '[{"id":4,"name":"Hannah","score":100},{"id":5,"name":"Dan","score":25},{"id":1,"name":"Anna","score":10},{"id":6,"name":"Cara","score":3},{"id":2,"name":"Andy","score":2}]',
++     d: 'desc',
++     q: 'A'
++   },
++   {
++     a: '[{"id":1,"name":"Anna","score":10},{"id":2,"name":"Andy","score":2},{"id":4,"name":"Hannah","score":100},{"id":5,"name":"Dan","score":25}]',
++     b: '[{"id":2,"name":"Andy","score":2},{"id":1,"name":"Anna","score":10},{"id":5,"name":"Dan","score":25},{"id":4,"name":"Hannah","score":100}]',
++     d: 'asc',
++     q: 'an'
++   },
++   {
++     a: '[{"id":1,"name":"Anna","score":10},{"id":2,"name":"Andy","score":2},{"id":4,"name":"Hannah","score":100},{"id":5,"name":"Dan","score":25}]',
++     b: '[{"id":4,"name":"Hannah","score":100},{"id":5,"name":"Dan","score":25},{"id":1,"name":"Anna","score":10},{"id":2,"name":"Andy","score":2}]',
++     d: 'desc',
++     q: 'an'
++   },
++   {
++     a: '[{"id":1,"name":"Anna","score":10},{"id":2,"name":"Andy","score":2},{"id":4,"name":"Hannah","score":100},{"id":5,"name":"Dan","score":25}]',
++     b: '[{"id":2,"name":"Andy","score":2},{"id":1,"name":"Anna","score":10},{"id":5,"name":"Dan","score":25},{"id":4,"name":"Hannah","score":100}]',
++     d: 'asc',
++     q: 'AN'
++   },
++   {
++     a: '[{"id":1,"name":"Anna","score":10},{"id":2,"name":"Andy","score":2},{"id":4,"name":"Hannah","score":100},{"id":5,"name":"Dan","score":25}]',
++     b: '[{"id":4,"name":"Hannah","score":100},{"id":5,"name":"Dan","score":25},{"id":1,"name":"Anna","score":10},{"id":2,"name":"Andy","score":2}]',
++     d: 'desc',
++     q: 'AN'
++   },
++   {
++     a: '[{"id":1,"name":"Anna","score":10},{"id":2,"name":"Andy","score":2},{"id":4,"name":"Hannah","score":100},{"id":5,"name":"Dan","score":25}]',
++     b: '[{"id":2,"name":"Andy","score":2},{"id":1,"name":"Anna","score":10},{"id":5,"name":"Dan","score":25},{"id":4,"name":"Hannah","score":100}]',
++     d: 'asc',
++     q: ' an '
++   },
++   {
++     a: '[{"id":1,"name":"Anna","score":10},{"id":2,"name":"Andy","score":2},{"id":4,"name":"Hannah","score":100},{"id":5,"name":"Dan","score":25}]',
++     b: '[{"id":4,"name":"Hannah","score":100},{"id":5,"name":"Dan","score":25},{"id":1,"name":"Anna","score":10},{"id":2,"name":"Andy","score":2}]',
++     d: 'desc',
++     q: ' an '
++   },
++   {
++     a: '[{"id":1,"name":"Anna","score":10},{"id":2,"name":"Andy","score":2},{"id":4,"name":"Hannah","score":100},{"id":5,"name":"Dan","score":25}]',
++     b: '[{"id":2,"name":"Andy","score":2},{"id":1,"name":"Anna","score":10},{"id":5,"name":"Dan","score":25},{"id":4,"name":"Hannah","score":100}]',
++     d: 'asc',
++     q: 'n'
++   },
++   {
++     a: '[{"id":1,"name":"Anna","score":10},{"id":2,"name":"Andy","score":2},{"id":4,"name":"Hannah","score":100},{"id":5,"name":"Dan","score":25}]',
++     b: '[{"id":4,"name":"Hannah","score":100},{"id":5,"name":"Dan","score":25},{"id":1,"name":"Anna","score":10},{"id":2,"name":"Andy","score":2}]',
++     d: 'desc',
++     q: 'n'
++   }
++ ]
+- []
+
+  ok  filter-then-sort selects exactly the filter-only records and never mutates the input
+  ok  no console errors or page errors occurred
+
+4/7 tests passed
+exit code with deliberately broken code: 1

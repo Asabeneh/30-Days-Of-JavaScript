@@ -1,0 +1,9 @@
+  ok  UI matches the expected-result table for every row
+  ok  numeric order: 2 comes before 10 (not string order)
+  ok  query is case-insensitive: an / AN / aN select the same records
+  ok  no match shows an explicit message; clearing the query restores everything
+  ok  implementation agrees with the independent reference on every query/direction pair
+  ok  filter-then-sort selects exactly the filter-only records and never mutates the input
+  ok  no console errors or page errors occurred
+
+7/7 tests passed

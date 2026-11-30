@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>R54-T033 · Search and sort</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 30rem; margin: 2rem auto; padding: 0 1rem; }
+    input, select { padding: .35rem; margin-right: .5rem; }
+    #results { padding-left: 1.2rem; }
+    .score { font-weight: 600; margin-left: .4rem; }
+    #no-match { padding: .8rem; background: #fff4e5; border: 1px solid #f0b86e; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Characters</h1>
+    <label>Search <input id="query" type="search" placeholder="e.g. an"></label>
+    <label>Sort by score
+      <select id="direction"><option value="asc">Low to high</option><option value="desc">High to low</option></select>
+    </label>
+    <ul id="results" data-testid="results"></ul>
+    <p id="no-match" data-testid="no-match" role="status" hidden>No matching characters</p>
+  </main>
+  <script type="module" src="./example.js"></script>
+</body>
+</html>
