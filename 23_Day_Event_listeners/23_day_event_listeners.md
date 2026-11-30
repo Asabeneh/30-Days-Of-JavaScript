@@ -330,3 +330,14 @@ We can access all the key numbers of the keyboard using different event listener
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 22](../22_Day_Manipulating_DOM_object/22_day_manipulating_DOM_object.md) | [Day 24 >>](../24_Day_Project_solar_system/24_day_project_solar_system.md)
+
+
+### Added activity: event lifecycle (applied lab R54-T035)
+
+> This is an added activity, not one of the original numbered exercises.
+
+Attach a button handler once, expose cleanup, and verify keyboard activation, using an injected clock and storage so every run is repeatable. See [`applied-labs/r54-t035`](./applied-labs/r54-t035/README.md).
+
+- **Inputs:** one click, then Enter, then Space; re-mount three times and click once; call `unmount()` and click again.
+- **Expected result:** each click adds exactly 1 (also after re-mounts), Enter and Space both work, and after cleanup clicks change nothing. Two isolated runs produce identical results.
+- **Check:** `node 23_Day_Event_listeners/applied-labs/r54-t035/check.mjs`

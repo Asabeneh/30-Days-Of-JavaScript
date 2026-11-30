@@ -1,0 +1,6 @@
+{
+  "name": "30-days-of-javascript-applied-labs",
+  "private": true,
+  "type": "module",
+  "devDependencies": { "playwright": "1.63.0" }
+}

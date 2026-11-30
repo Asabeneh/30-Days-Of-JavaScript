@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>R54-T035 · Event lifecycle</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 30rem; margin: 2rem auto; padding: 0 1rem; }
+    button { padding: .5rem 1rem; font-size: 1rem; }
+    .count { font-size: 2rem; font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body>
+  <!-- The markup is static on purpose: mounting only ATTACHES a handler, so a careless re-mount really could double it. -->
+  <main id="app">
+    <h1>Event lifecycle</h1>
+    <button type="button" data-role="inc">Add one</button>
+    <p>Count: <span class="count" data-role="count">0</span></p>
+    <p>Last click: <span data-role="last">never</span></p>
+  </main>
+  <script type="module" src="./example.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+  FAIL run 1 matches the hand-written expected table (click, keyboard, re-mount, cleanup)
+       Expected values to be strictly deep-equal:
++ actual - expected
+... Skipped lines
+
+  [
+    {
+      count: '0',
+      last: 'never',
+      listeners: 1,
+...
+      last: '2026-01-01T00:00:02.000Z',
++     listeners: 4,
+-     listeners: 1,
+      step: 'after 3 re-mounts',
+      stored: '3'
+    },
+    {
+      count: '4',
++     last: '2026-01-01T00:00:06.000Z',
++     listeners: 4,
+-     last: '2026-01-01T00:00:03.000Z',
+-     listeners: 1,
+      step: 'one click after re-mounts',
+      stored: '4'
+    },
+    {
+      count: '4',
++     last: '2026-01-01T00:00:06.000Z',
++     listeners: 3,
+-     last: '2026-01-01T00:00:03.000Z',
+-     listeners: 0,
+      step: 'after unmount (cleanup)',
+      stored: '4'
+    },
+    {
++     count: '5',
++     last: '2026-01-01T00:00:09.000Z',
++     listeners: 3,
+-     count: '4',
+-     last: '2026-01-01T00:00:03.000Z',
+-     listeners: 0,
+      step: 'click after cleanup',
++     stored: '5'
+-     stored: '4'
+    },
+    {
++     count: '6',
++     last: '2026-01-01T00:00:13.000Z',
++     listeners: 4,
+-     count: '5',
+-     last: '2026-01-01T00:00:04.000Z',
+-     listeners: 1,
+      step: 'mount again + one click',
++     stored: '6'
+-     stored: '5'
+    }
+  ]
+
+  FAIL run 2 (fresh isolated session) matches the same table
+       Expected values to be strictly deep-equal:
++ actual - expected
+... Skipped lines
+
+  [
+    {
+      count: '0',
+      last: 'never',
+      listeners: 1,
+...
+      last: '2026-01-01T00:00:02.000Z',
++     listeners: 4,
+-     listeners: 1,
+      step: 'after 3 re-mounts',
+      stored: '3'
+    },
+    {
+      count: '4',
++     last: '2026-01-01T00:00:06.000Z',
++     listeners: 4,
+-     last: '2026-01-01T00:00:03.000Z',
+-     listeners: 1,
+      step: 'one click after re-mounts',
+      stored: '4'
+    },
+    {
+      count: '4',
++     last: '2026-01-01T00:00:06.000Z',
++     listeners: 3,
+-     last: '2026-01-01T00:00:03.000Z',
+-     listeners: 0,
+      step: 'after unmount (cleanup)',
+      stored: '4'
+    },
+    {
++     count: '5',
++     last: '2026-01-01T00:00:09.000Z',
++     listeners: 3,
+-     count: '4',
+-     last: '2026-01-01T00:00:03.000Z',
+-     listeners: 0,
+      step: 'click after cleanup',
++     stored: '5'
+-     stored: '4'
+    },
+    {
++     count: '6',
++     last: '2026-01-01T00:00:13.000Z',
++     listeners: 4,
+-     count: '5',
+-     last: '2026-01-01T00:00:04.000Z',
+-     listeners: 1,
+      step: 'mount again + one click',
++     stored: '6'
+-     stored: '5'
+    }
+  ]
+
+  ok  two isolated runs agree with each other exactly
+  ok  one click increments exactly once (even after 3 re-mounts)
+  ok  keyboard activation works for both Enter and Space
+  FAIL cleanup leaves zero listeners and a later click changes nothing
+       Expected values to be strictly equal:
+
+3 !== 0
+
+  ok  no console errors or page errors in either run
+
+4/7 tests passed
+exit code with deliberately broken code: 1

@@ -1,0 +1,9 @@
+  ok  run 1 matches the hand-written expected table (click, keyboard, re-mount, cleanup)
+  ok  run 2 (fresh isolated session) matches the same table
+  ok  two isolated runs agree with each other exactly
+  ok  one click increments exactly once (even after 3 re-mounts)
+  ok  keyboard activation works for both Enter and Space
+  ok  cleanup leaves zero listeners and a later click changes nothing
+  ok  no console errors or page errors in either run
+
+7/7 tests passed
