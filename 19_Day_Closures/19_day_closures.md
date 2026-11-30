@@ -99,6 +99,17 @@ console.log(innerFuncs.minusOne)
 
 1. Create a personAccount out function. It has firstname, lastname, incomes, expenses  inner variables. It has totalIncome, totalExpense, accountInfo,addIncome, addExpense and accountBalance inner functions. Incomes is a set of incomes and its description and expenses is also a set of expenses and its description.
 
+### Added activity: closure isolation and boundaries (applied lab R54-T032)
+
+> This is an added activity, not one of the original numbered exercises.
+
+Write `createCounter(start = 0)` returning `{ increment(step = 1), read() }`. See [`applied-labs/r54-t032`](./applied-labs/r54-t032/README.md).
+
+- **Inputs:** two counters `a` and `b`; call `a.increment()` twice. Then try invalid steps (`0`, `-1`, `1.5`, `''`, `null`, `NaN`).
+- **Expected result:** `a.read()` is `2` and `b.read()` is `0`; the count is not a global variable; an omitted step means `1`; every invalid step throws and leaves the count unchanged.
+- **Exact boundary:** the count may *equal* `Number.MAX_SAFE_INTEGER` (9007199254740991), but an `increment` that would take it *above* that value throws a `RangeError` and the count stays at the maximum.
+- **Check:** `node 19_Day_Closures/applied-labs/r54-t032/check.mjs`
+
 🎉 CONGRATULATIONS ! 🎉
 
 [<< Day 18](../18_Day_Promises/18_day_promises.md) | [Day 20 >>](../20_Day_Writing_clean_codes/20_day_writing_clean_codes.md)

@@ -1,0 +1,42 @@
+  FAIL UI: incrementing A twice gives A=2 and B=0
+       Expected values to be strictly equal:
+
+'4' !== '2'
+
+  FAIL UI: incrementing B afterwards does not change A
+       Expected values to be strictly equal:
+
+'2' !== '1'
+
+  FAIL API: two instances are independent (2 vs 0)
+       Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
++   4,
+-   2,
+    0
+  ]
+
+  ok  internal state is not a global variable
+  ok  API: state is private (no count property on the returned object)
+  FAIL boundary: empty step input uses the default step of 1
+       Expected values to be strictly equal:
+
+'6' !== '3'
+
+  ok  boundary: invalid steps in the UI show an error and leave the value unchanged
+  ok  API: every invalid step throws and never changes the count
+  ok  API: invalid start values throw
+  FAIL API: exact upper boundary — MAX_SAFE_INTEGER is reachable, one more is rejected
+       Expected values to be strictly equal:
++ actual - expected
+
++ 9007199254740992
+- 9007199254740991
+                 ^
+
+  ok  no console errors or page errors occurred
+
+6/11 tests passed
+T032 mutated exit=1

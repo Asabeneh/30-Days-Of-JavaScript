@@ -1,0 +1,4 @@
+node: v22.23.5
+playwright: 1.63.0
+chromium build: chromium-1243
+command: node 19_Day_Closures/applied-labs/r54-t032/check.mjs
