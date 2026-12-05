@@ -771,7 +771,7 @@ console.log(gravity, boilingPoint,  PI)
 ```
 
 ```js
-// Variables can also be declaring in one line separated by comma, however I recommend to use a seperate line to make code more readble
+// Variables can also be declaring in one line separated by comma, however I recommend to use a separate line to make code more readable
 
 let name =  'Asabeneh', job =  'teacher', live =  'Finland'
 
