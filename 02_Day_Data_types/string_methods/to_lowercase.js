@@ -1,7 +1,7 @@
 // toLowerCase(): this method changes the string to lowercase letters.
-let string = 'JavasCript'
+const string = 'JavasCript'
 console.log(string.toLowerCase())     // javascript
-let firstName = 'Asabeneh'
+const firstName = 'Asabeneh'
 console.log(firstName.toLowerCase())  // asabeneh
-let country = 'Finland'
+const country = 'Finland'
 console.log(country.toLowerCase())   // finland

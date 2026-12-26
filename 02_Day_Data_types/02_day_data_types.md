@@ -18,7 +18,7 @@
 
 ![Thirty Days Of JavaScript](../images/banners/day_1_2.png)
 
-- [📔 Day 2](#-day-2)
+- [•  Day 2](#-day-2)
 	- [Data Types](#data-types)
 		- [Primitive Data Types](#primitive-data-types)
 		- [Non-Primitive Data Types](#non-primitive-data-types)
@@ -39,16 +39,18 @@
 			- [String to Int](#string-to-int)
 			- [String to Float](#string-to-float)
 			- [Float to Int](#float-to-int)
-	- [💻 Day 2: Exercises](#-day-2-exercises)
+	- [•  Day 2: Exercises](#-day-2-exercises)
 		- [Exercise: Level 1](#exercise-level-1)
 		- [Exercise: Level 2](#exercise-level-2)
 		- [Exercises: Level 3](#exercises-level-3)
 
-# 📔 Day 2
+#  Day 2
 
 ## Data Types
 
 In the previous section, we mentioned a little bit about data types. Data or values have data types. Data types describe the characteristics of data. Data types can be divided into two:
+
+Use `const` by default when a variable is not reassigned, and use `let` only when reassignment is needed. This lesson does not recommend `var`.
 
 1. Primitive data types
 2. Non-primitive data types(Object References)
@@ -75,7 +77,7 @@ Now, let us see what exactly primitive and non-primitive data types mean.
 **Example:**
 
 ```js
-let word = 'JavaScript'
+const word = 'JavaScript'
 ```
 
 If we try to modify the string stored in variable *word*, JavaScript should raise an error. Any data type under a single quote, double quote, or backtick quote is a string data type.
@@ -88,18 +90,18 @@ This expression does not change the string stored in the variable *word*. So, we
 Primitive data types are compared by its values. Let us compare different data values. See the example below:
 
 ```js
-let numOne = 3
-let numTwo = 3
+const numOne = 3
+const numTwo = 3
 
 console.log(numOne == numTwo)      // true
 
-let js = 'JavaScript'
-let py = 'Python'
+const js = 'JavaScript'
+const py = 'Python'
 
 console.log(js == py)             //false 
 
-let lightOn = true
-let lightOff = false
+const lightOn = true
+const lightOff = false
 
 console.log(lightOn == lightOff) // false
 ```
@@ -110,7 +112,7 @@ console.log(lightOn == lightOff) // false
 Let us see by creating an array. An array is a list of data values in a square bracket. Arrays can contain the same or different data types. Array values are referenced by their index. In JavaScript array index starts at zero. I.e., the first element of an array is found at index zero, the second element at index one, and the third element at index two, etc.
 
 ```js
-let nums = [1, 2, 3]
+const nums = [1, 2, 3]
 nums[0] = 10
 
 console.log(nums)  // [10, 2, 3]
@@ -119,18 +121,18 @@ console.log(nums)  // [10, 2, 3]
 As you can see, an array, which is a non-primitive data type is mutable. Non-primitive data types cannot be compared by value. Even if two non-primitive data types have the same properties and values, they are not strictly equal.
 
 ```js
-let nums = [1, 2, 3]
-let numbers = [1, 2, 3]
+const nums = [1, 2, 3]
+const numbers = [1, 2, 3]
 
 console.log(nums == numbers)  // false
 
-let userOne = {
+const userOne = {
 name:'Asabeneh',
 role:'teaching',
 country:'Finland'
 }
 
-let userTwo = {
+const userTwo = {
 name:'Asabeneh',
 role:'teaching',
 country:'Finland'
@@ -143,18 +145,18 @@ Rule of thumb, we do not compare non-primitive data types. Do not compare arrays
 Non-primitive values are referred to as reference types, because they are being compared by reference instead of value. Two objects are only strictly equal if they refer to the same underlying object.
 
 ```js
-let nums = [1, 2, 3]
-let numbers = nums
+const nums = [1, 2, 3]
+const numbers = nums
 
 console.log(nums == numbers)  // true
 
-let userOne = {
+const userOne = {
 name:'Asabeneh',
 role:'teaching',
 country:'Finland'
 }
 
-let userTwo = userOne
+const userTwo = userOne
 
 console.log(userOne == userTwo)  // true
 ```
@@ -169,9 +171,9 @@ Let's see some examples of Numbers.
 ### Declaring Number Data Types
 
 ```js
-let age = 35
+const age = 35
 const gravity = 9.81  // we use const for non-changing values, gravitational constant in  m/s2
-let mass = 72         // mass in Kilogram
+const mass = 72         // mass in Kilogram
 const PI = 3.14       // pi a geometrical constant
 
 // More Examples
@@ -248,18 +250,18 @@ Math.cos(60)
 The JavaScript Math Object has a random() method number generator which generates number from 0 to 0.999999999...
 
 ```js
-let randomNum = Math.random() // generates 0 to 0.999...
+const randomNum = Math.random() // generates 0 to 0.999...
 ```
 
 Now, let us see how we can use random() method to generate a random number between 0 and 10:
 
 ```js
-let randomNum = Math.random()         // generates 0 to 0.999
-let numBtnZeroAndTen = randomNum * 11
+const randomNum = Math.random()         // generates 0 to 0.999
+const numBtnZeroAndTen = randomNum * 11
 
 console.log(numBtnZeroAndTen)         // this gives: min 0 and max 10.99
 
-let randomNumRoundToFloor = Math.floor(numBtnZeroAndTen)
+const randomNumRoundToFloor = Math.floor(numBtnZeroAndTen)
 console.log(randomNumRoundToFloor)    // this gives between 0 and 10
 ```
 
@@ -269,15 +271,15 @@ Strings are texts, which are under **_single_**  , **_double_**, **_back-tick_**
 Let's see some examples of strings:
 
 ```js
-let space = ' '           // an empty space string
-let firstName = 'Asabeneh'
-let lastName = 'Yetayeh'
-let country = 'Finland'
-let city = 'Helsinki'
-let language = 'JavaScript'
-let job = 'teacher'
-let quote = "The saying,'Seeing is Believing' is not correct in 2020."
-let quotWithBackTick = `The saying,'Seeing is Believing' is not correct in 2020.`
+const space = ' '           // an empty space string
+const firstName = 'Asabeneh'
+const lastName = 'Yetayeh'
+const country = 'Finland'
+const city = 'Helsinki'
+const language = 'JavaScript'
+const job = 'teacher'
+const quote = "The saying,'Seeing is Believing' is not correct in 2020."
+const quotWithBackTick = `The saying,'Seeing is Believing' is not correct in 2020.`
 ```
 
 ### String Concatenation
@@ -286,7 +288,7 @@ Connecting two or more strings together is called concatenation.
 Using the strings declared in the previous String section:
 
 ```js
-let fullName = firstName + space + lastName; // concatenation, merging two string together.
+const fullName = firstName + space + lastName; // concatenation, merging two string together.
 console.log(fullName);
 ```
 
@@ -302,18 +304,18 @@ Concatenating using the addition operator is an old way. This way of concatenati
 
 ```js
 // Declaring different variables of different data types
-let space = ' '
-let firstName = 'Asabeneh'
-let lastName = 'Yetayeh'
-let country = 'Finland'
-let city = 'Helsinki'
-let language = 'JavaScript'
-let job = 'teacher'
-let age = 250
+const space = ' '
+const firstName = 'Asabeneh'
+const lastName = 'Yetayeh'
+const country = 'Finland'
+const city = 'Helsinki'
+const language = 'JavaScript'
+const job = 'teacher'
+const age = 250
 
 
-let fullName =firstName + space + lastName
-let personInfoOne = fullName + '. I am ' + age + '. I live in ' + country; // ES5 string addition
+const fullName =firstName + space + lastName
+const personInfoOne = fullName + '. I am ' + age + '. I live in ' + country; // ES5 string addition
 
 console.log(personInfoOne)
 ```
@@ -393,25 +395,25 @@ To create a template strings, we use two back-ticks. We can inject data as expre
 
 ```js
 console.log(`The sum of 2 and 3 is 5`)              // statically writing the data
-let a = 2
-let b = 3
+const a = 2
+const b = 3
 console.log(`The sum of ${a} and ${b} is ${a + b}`) // injecting the data dynamically
 ```
 
 **Example:2**
 
 ```js
-let firstName = 'Asabeneh'
-let lastName = 'Yetayeh'
-let country = 'Finland'
-let city = 'Helsinki'
-let language = 'JavaScript'
-let job = 'teacher'
-let age = 250
-let fullName = firstName + ' ' + lastName
+const firstName = 'Asabeneh'
+const lastName = 'Yetayeh'
+const country = 'Finland'
+const city = 'Helsinki'
+const language = 'JavaScript'
+const job = 'teacher'
+const age = 250
+const fullName = firstName + ' ' + lastName
 
-let personInfoTwo = `I am ${fullName}. I am ${age}. I live in ${country}.` //ES6 - String interpolation method
-let personInfoThree = `I am ${fullName}. I live in ${city}, ${country}. I am a ${job}. I teach ${language}.`
+const personInfoTwo = `I am ${fullName}. I am ${age}. I live in ${country}.` //ES6 - String interpolation method
+const personInfoThree = `I am ${fullName}. I live in ${city}, ${country}. I am a ${job}. I teach ${language}.`
 console.log(personInfoTwo)
 console.log(personInfoThree)
 ```
@@ -424,8 +426,8 @@ I am Asabeneh Yetayeh. I live in Helsinki, Finland. I am a teacher. I teach Java
 Using a string template or string interpolation method, we can add expressions, which could be a value, or some operations (comparison, arithmetic operations, ternary operation).
 
 ```js
-let a = 2
-let b = 3
+const a = 2
+const b = 3
 console.log(`${a} is greater than ${b}: ${a > b}`)
 ```
 
@@ -442,9 +444,9 @@ Everything in JavaScript is an object. A string is a primitive data type that me
 **Example:**
 
 ```js
-let js = 'JavaScript'
+const js = 'JavaScript'
 console.log(js.length)         // 10
-let firstName = 'Asabeneh'
+const firstName = 'Asabeneh'
 console.log(firstName.length)  // 8
 ```
 
@@ -455,18 +457,18 @@ console.log(firstName.length)  // 8
 Let us access different characters in 'JavaScript' string.
 
 ```js
-let string = 'JavaScript'
-let firstLetter = string[0]
+const string = 'JavaScript'
+const firstLetter = string[0]
 
 console.log(firstLetter)           // J
 
-let secondLetter = string[1]       // a
-let thirdLetter = string[2]
-let lastLetter = string[9]
+const secondLetter = string[1]       // a
+const thirdLetter = string[2]
+const lastLetter = string[9]
 
 console.log(lastLetter)            // t
 
-let lastIndex = string.length - 1
+const lastIndex = string.length - 1
 
 console.log(lastIndex)  // 9
 console.log(string[lastIndex])    // t
@@ -475,15 +477,15 @@ console.log(string[lastIndex])    // t
 3. *toUpperCase()*: this method changes the string to uppercase letters.
 
 ```js
-let string = 'JavaScript'
+const string = 'JavaScript'
 
 console.log(string.toUpperCase())     // JAVASCRIPT
 
-let firstName = 'Asabeneh'
+const firstName = 'Asabeneh'
 
 console.log(firstName.toUpperCase())  // ASABENEH
 
-let country = 'Finland'
+const country = 'Finland'
 
 console.log(country.toUpperCase())    // FINLAND
 ```
@@ -491,15 +493,15 @@ console.log(country.toUpperCase())    // FINLAND
 4. *toLowerCase()*: this method changes the string to lowercase letters.
 
 ```js
-let string = 'JavasCript'
+const string = 'JavasCript'
 
 console.log(string.toLowerCase())     // javascript
 
-let firstName = 'Asabeneh'
+const firstName = 'Asabeneh'
 
 console.log(firstName.toLowerCase())  // asabeneh
 
-let country = 'Finland'
+const country = 'Finland'
 
 console.log(country.toLowerCase())   // finland
 ```
@@ -507,23 +509,23 @@ console.log(country.toLowerCase())   // finland
 5. *substr()*: It takes two arguments, the starting index and number of characters to slice.
 
 ```js
-let string = 'JavaScript'
+const string = 'JavaScript'
 console.log(string.substr(4,6))    // Script
 
-let country = 'Finland'
+const country = 'Finland'
 console.log(country.substr(3, 4))   // land
 ```
 
 6. *substring()*: It takes two arguments, the starting index and the stopping index but it doesn't include the character at the stopping index.
 
 ```js
-let string = 'JavaScript'
+const string = 'JavaScript'
 
 console.log(string.substring(0,4))     // Java
 console.log(string.substring(4,10))    // Script
 console.log(string.substring(4))       // Script
 
-let country = 'Finland'
+const country = 'Finland'
 
 console.log(country.substring(0, 3))   // Fin
 console.log(country.substring(3, 7))   // land
@@ -533,31 +535,31 @@ console.log(country.substring(3))      // land
 7. *split()*: The split method splits a string at a specified place.
 
 ```js
-let string = '30 Days Of JavaScript'
+const string = '30 Days Of JavaScript'
 
 console.log(string.split())     // Changes to an array -> ["30 Days Of JavaScript"]
 console.log(string.split(' '))  // Split to an array at space -> ["30", "Days", "Of", "JavaScript"]
 
-let firstName = 'Asabeneh'
+const firstName = 'Asabeneh'
 
 console.log(firstName.split())    // Change to an array - > ["Asabeneh"]
 console.log(firstName.split(''))  // Split to an array at each letter ->  ["A", "s", "a", "b", "e", "n", "e", "h"]
 
-let countries = 'Finland, Sweden, Norway, Denmark, and Iceland'
+const countries = 'Finland, Sweden, Norway, Denmark, and Iceland'
 
 console.log(countries.split(','))  // split to any array at comma -> ["Finland", " Sweden", " Norway", " Denmark", " and Iceland"]
-console.log(countries.split(', ')) //  ["Finland", "Sweden", "Norway", "Denmark", "and Iceland"]
+console.log(countries.split(', ')) // Â ["Finland", "Sweden", "Norway", "Denmark", "and Iceland"]
 ```
 
 8. *trim()*: Removes trailing space in the beginning or the end of a string.
 
 ```js
-let string = '   30 Days Of JavaScript   '
+const string = '   30 Days Of JavaScript   '
 
 console.log(string)
 console.log(string.trim(' '))
 
-let firstName = ' Asabeneh '
+const firstName = ' Asabeneh '
 
 console.log(firstName)
 console.log(firstName.trim())  // still removes spaces at the beginning and the end of the string
@@ -573,7 +575,7 @@ Asabeneh
 9. *includes()*: It takes a substring argument and it checks if substring argument exists in the string. *includes()* returns a boolean. If a substring exist in a string, it returns true, otherwise it returns false.
 
 ```js
-let string = '30 Days Of JavaScript'
+const string = '30 Days Of JavaScript'
 
 console.log(string.includes('Days'))     // true
 console.log(string.includes('days'))     // false - it is case sensitive!
@@ -582,7 +584,7 @@ console.log(string.includes('script'))   // false
 console.log(string.includes('java'))     // false
 console.log(string.includes('Java'))     // true
 
-let country = 'Finland'
+const country = 'Finland'
 
 console.log(country.includes('fin'))     // false
 console.log(country.includes('Fin'))     // true
@@ -597,10 +599,10 @@ string.replace(oldsubstring, newsubstring)
 ```
 
 ```js
-let string = '30 Days Of JavaScript'
+const string = '30 Days Of JavaScript'
 console.log(string.replace('JavaScript', 'Python')) // 30 Days Of Python
 
-let country = 'Finland'
+const country = 'Finland'
 console.log(country.replace('Fin', 'Noman'))       // Nomanland
 ```
 
@@ -611,10 +613,10 @@ string.charAt(index)
 ```
 
 ```js
-let string = '30 Days Of JavaScript'
+const string = '30 Days Of JavaScript'
 console.log(string.charAt(0))        // 3
 
-let lastIndex = string.length - 1
+const lastIndex = string.length - 1
 console.log(string.charAt(lastIndex)) // t
 ```
 
@@ -625,10 +627,10 @@ string.charCodeAt(index)
 ```
 
 ```js
-let string = '30 Days Of JavaScript'
+const string = '30 Days Of JavaScript'
 console.log(string.charCodeAt(3))        // D ASCII number is 68
 
-let lastIndex = string.length - 1
+const lastIndex = string.length - 1
 console.log(string.charCodeAt(lastIndex)) // t ASCII is 116
 
 ```
@@ -640,7 +642,7 @@ string.indexOf(substring)
 ```
 
 ```js
-let string = '30 Days Of JavaScript'
+const string = '30 Days Of JavaScript'
 
 console.log(string.indexOf('D'))          // 3
 console.log(string.indexOf('Days'))       // 3
@@ -660,7 +662,7 @@ string.lastIndexOf(substring)
 ```
 
 ```js
-let string = 'I love JavaScript. If you do not love JavaScript what else can you love.'
+const string = 'I love JavaScript. If you do not love JavaScript what else can you love.'
 
 console.log(string.lastIndexOf('love'))       // 67
 console.log(string.lastIndexOf('you'))        // 63
@@ -674,10 +676,10 @@ string.concat(substring, substring, substring)
 ```
 
 ```js
-let string = '30'
+const string = '30'
 console.log(string.concat("Days", "Of", "JavaScript")) // 30DaysOfJavaScript
 
-let country = 'Fin'
+const country = 'Fin'
 console.log(country.concat("land")) // Finland
 ```
 
@@ -689,13 +691,13 @@ string.startsWith(substring)
 ```
 
 ```js
-let string = 'Love is the best to in this world'
+const string = 'Love is the best to in this world'
 
 console.log(string.startsWith('Love'))   // true
 console.log(string.startsWith('love'))   // false
 console.log(string.startsWith('world'))  // false
 
-let country = 'Finland'
+const country = 'Finland'
 
 console.log(country.startsWith('Fin'))   // true
 console.log(country.startsWith('fin'))   // false
@@ -709,13 +711,13 @@ string.endsWith(substring)
 ```
 
 ```js
-let string = 'Love is the most powerful feeling in the world'
+const string = 'Love is the most powerful feeling in the world'
 
 console.log(string.endsWith('world'))         // true
 console.log(string.endsWith('love'))          // false
 console.log(string.endsWith('in the world')) // true
 
-let country = 'Finland'
+const country = 'Finland'
 
 console.log(country.endsWith('land'))         // true
 console.log(country.endsWith('fin'))          // false
@@ -729,7 +731,7 @@ string.search(substring)
 ```
 
 ```js
-let string = 'I love JavaScript. If you do not love JavaScript what else can you love.'
+const string = 'I love JavaScript. If you do not love JavaScript what else can you love.'
 console.log(string.search('love'))          // 2
 console.log(string.search(/javascript/gi))  // 7
 ```
@@ -737,9 +739,9 @@ console.log(string.search(/javascript/gi))  // 7
 19. *match*: it takes a substring or regular expression pattern as an argument and it returns an array if there is match if not it returns null. Let us see how a regular expression pattern looks like. It starts with / sign and ends with / sign.
 
 ```js
-let string = 'love'
-let patternOne = /love/     // with out any flag
-let patternTwo = /love/gi   // g-means to search in the whole text, i - case insensitive
+const string = 'love'
+const patternOne = /love/     // with out any flag
+const patternTwo = /love/gi   // g-means to search in the whole text, i - case insensitive
 ```
 
 Match syntax
@@ -750,7 +752,7 @@ string.match(substring)
 ```
 
 ```js
-let string = 'I love JavaScript. If you do not love JavaScript what else can you love.'
+const string = 'I love JavaScript. If you do not love JavaScript what else can you love.'
 console.log(string.match('love'))
 ```
 
@@ -759,15 +761,15 @@ console.log(string.match('love'))
 ```
 
 ```js
-let pattern = /love/gi
+const pattern = /love/gi
 console.log(string.match(pattern))   // ["love", "love", "love"]
 ```
 
 Let us extract numbers from text using a regular expression. This is not the regular expression section, do not panic! We will cover regular expressions later on.
 
 ```js
-let txt = 'In 2019, I ran 30 Days of Python. Now, in 2020 I am super exited to start this challenge'
-let regEx = /\d+/
+const txt = 'In 2019, I ran 30 Days of Python. Now, in 2020 I am super exited to start this challenge'
+const regEx = /\d+/
 
 // d with escape character means d not a normal d instead acts a digit
 // + means one or more digit numbers,
@@ -784,7 +786,7 @@ string.repeat(n)
 ```
 
 ```js
-let string = 'love'
+const string = 'love'
 console.log(string.repeat(10)) // lovelovelovelovelovelovelovelovelovelove
 ```
 
@@ -800,12 +802,12 @@ To check the data type of a certain variable we use the _typeof_ method.
 // Different javascript data types
 // Let's declare different data types
 
-let firstName = 'Asabeneh'      // string
-let lastName = 'Yetayeh'        // string
-let country = 'Finland'         // string
-let city = 'Helsinki'           // string
-let age = 250                   // number, it is not my real age, do not worry about it
-let job                         // undefined, because a value was not assigned
+const firstName = 'Asabeneh'      // string
+const lastName = 'Yetayeh'        // string
+const country = 'Finland'         // string
+const city = 'Helsinki'           // string
+const age = 250                   // number, it is not my real age, do not worry about it
+const job                         // undefined, because a value was not assigned
 
 console.log(typeof 'Asabeneh')  // string
 console.log(typeof firstName)   // string
@@ -834,21 +836,21 @@ We can convert string to number using the following methods:
 - Plus sign(+)
 
 ```js
-let num = '10'
-let numInt = parseInt(num)
+const num = '10'
+const numInt = parseInt(num)
 console.log(numInt) // 10
 ```
 
 ```js
-let num = '10'
-let numInt = Number(num)
+const num = '10'
+const numInt = Number(num)
 
 console.log(numInt) // 10
 ```
 
 ```js
-let num = '10'
-let numInt = +num
+const num = '10'
+const numInt = +num
 
 console.log(numInt) // 10
 ```
@@ -863,22 +865,22 @@ We can convert string float to number using the following methods:
 - Plus sign(+)
 
 ```js
-let num = '9.81'
-let numFloat = parseFloat(num)
+const num = '9.81'
+const numFloat = parseFloat(num)
 
 console.log(numFloat) // 9.81
 ```
 
 ```js
-let num = '9.81'
-let numFloat = Number(num)
+const num = '9.81'
+const numFloat = Number(num)
 
 console.log(numFloat) // 9.81
 ```
 
 ```js
-let num = '9.81'
-let numFloat = +num
+const num = '9.81'
+const numFloat = +num
 
 console.log(numFloat) // 9.81
 ```
@@ -891,15 +893,15 @@ We use the following method to convert float to int:
 - parseInt()
   
 ```js
-let num = 9.81
-let numInt = parseInt(num)
+const num = 9.81
+const numInt = parseInt(num)
 
 console.log(numInt) // 9
 ```
 
-🌕  You are awesome. You have just completed day 2 challenges and you are two steps ahead on your way to greatness. Now do some exercises for your brain and for your muscle.  
+•  You are awesome. You have just completed day 2 challenges and you are two steps ahead on your way to greatness. Now do some exercises for your brain and for your muscle.  
 
-## 💻 Day 2: Exercises
+## Day 2: Exercises
 
 ### Exercise: Level 1
 
@@ -925,7 +927,7 @@ console.log(numInt) // 9
 20. Use __trim()__ to remove any trailing whitespace at the beginning and the end of a string.E.g ' 30 Days Of JavaScript '.
 21. Use __startsWith()__ method with the string *30 Days Of JavaScript* and make the result true
 22. Use __endsWith()__ method with the string *30 Days Of JavaScript* and make the result true
-23. Use __match()__ method to find all the __a__’s in 30 Days Of JavaScript
+23. Use __match()__ method to find all the __a__â€™s in 30 Days Of JavaScript
 24. Use __concat()__ and merge '30 Days of' and 'JavaScript' to a single string, '30 Days Of JavaScript'
 25. Use __repeat()__ method to print 30 Days Of JavaScript 2 times
 
@@ -975,6 +977,6 @@ console.log(numInt) // 9
 
 4. Calculate the total annual income of the person by extracting the numbers from the following text. 'He earns 5000 euro from salary per month, 10000 euro annual bonus, 15000 euro online courses per month.'
 
-🎉 CONGRATULATIONS ! 🎉
+ CONGRATULATIONS ! 
 
 [<< Day 1](../readMe.md) | [Day 3 >>](../03_Day_Booleans_operators_date/03_booleans_operators_date.md)

@@ -1,14 +1,14 @@
-let word = 'JavaScript'
+const word = 'JavaScript'
 // we dont' modify string 
 // we don't do like this, word[0] = 'Y' 
-let numOne = 3
-let numTwo = 3
+const numOne = 3
+const numTwo = 3
 console.log(numOne == numTwo)      // true
 
-let js = 'JavaScript'
-let py = 'Python'
+const js = 'JavaScript'
+const py = 'Python'
 console.log(js == py)             //false 
 
-let lightOn = true
-let lightOff = false
+const lightOn = true
+const lightOff = false
 console.log(lightOn == lightOff) // false
