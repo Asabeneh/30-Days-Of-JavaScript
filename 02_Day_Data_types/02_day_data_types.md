@@ -18,7 +18,7 @@
 
 ![Thirty Days Of JavaScript](../images/banners/day_1_2.png)
 
-- [ðŸ“” Day 2](#-day-2)
+- [•  Day 2](#-day-2)
 	- [Data Types](#data-types)
 		- [Primitive Data Types](#primitive-data-types)
 		- [Non-Primitive Data Types](#non-primitive-data-types)
@@ -39,12 +39,12 @@
 			- [String to Int](#string-to-int)
 			- [String to Float](#string-to-float)
 			- [Float to Int](#float-to-int)
-	- [ðŸ’» Day 2: Exercises](#-day-2-exercises)
+	- [•  Day 2: Exercises](#-day-2-exercises)
 		- [Exercise: Level 1](#exercise-level-1)
 		- [Exercise: Level 2](#exercise-level-2)
 		- [Exercises: Level 3](#exercises-level-3)
 
-# ðŸ“” Day 2
+#  Day 2
 
 ## Data Types
 
@@ -899,9 +899,9 @@ const numInt = parseInt(num)
 console.log(numInt) // 9
 ```
 
-ðŸŒ•  You are awesome. You have just completed day 2 challenges and you are two steps ahead on your way to greatness. Now do some exercises for your brain and for your muscle.  
+•  You are awesome. You have just completed day 2 challenges and you are two steps ahead on your way to greatness. Now do some exercises for your brain and for your muscle.  
 
-## ðŸ’» Day 2: Exercises
+## Day 2: Exercises
 
 ### Exercise: Level 1
 
@@ -977,6 +977,6 @@ console.log(numInt) // 9
 
 4. Calculate the total annual income of the person by extracting the numbers from the following text. 'He earns 5000 euro from salary per month, 10000 euro annual bonus, 15000 euro online courses per month.'
 
-ðŸŽ‰ CONGRATULATIONS ! ðŸŽ‰
+ CONGRATULATIONS ! 
 
 [<< Day 1](../readMe.md) | [Day 3 >>](../03_Day_Booleans_operators_date/03_booleans_operators_date.md)
