@@ -1,8 +1,8 @@
 // toUpperCase(): this method changes the string to uppercase letters.
 
-let string = 'JavaScript'
+const string = 'JavaScript'
 console.log(string.toUpperCase())      // JAVASCRIPT
-let firstName = 'Asabeneh'
+const firstName = 'Asabeneh'
 console.log(firstName.toUpperCase())  // ASABENEH
-let country = 'Finland'
+const country = 'Finland'
 console.log(country.toUpperCase())    // FINLAND

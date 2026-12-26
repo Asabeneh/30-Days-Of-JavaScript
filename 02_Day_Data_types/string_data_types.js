@@ -1,7 +1,7 @@
-let space = ' ' // an empty space string
-let firstName = 'Asabeneh'
-let lastName = 'Yetayeh'
-let country = 'Finland'
-let city = 'Helsinki'
-let language = 'JavaScript'
-let job = 'teacher'
+const space = ' ' // an empty space string
+const firstName = 'Asabeneh'
+const lastName = 'Yetayeh'
+const country = 'Finland'
+const city = 'Helsinki'
+const language = 'JavaScript'
+const job = 'teacher'
