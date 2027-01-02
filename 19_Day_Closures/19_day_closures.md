@@ -53,7 +53,7 @@ console.log(innerFunc())
 3
 ```
 
-Let us more example of inner functions
+The two inner functions below share the same `count`. By returning both functions, we can update that count even after `outerFunction` has returned.
 
 ```js
 function outerFunction() {
@@ -68,14 +68,14 @@ function outerFunction() {
     }
 
     return {
-        plusOne:plusOne(),
-        minusOne:minusOne()
+        plusOne,
+        minusOne
     }
 }
 const innerFuncs = outerFunction()
 
-console.log(innerFuncs.plusOne)
-console.log(innerFuncs.minusOne)
+console.log(innerFuncs.plusOne())
+console.log(innerFuncs.minusOne())
 ```
 
 ```sh
